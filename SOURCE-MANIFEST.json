@@ -1,0 +1,15 @@
+{
+  "snapshot_utc": "2026-11-06T02:04:34.102253+00:00",
+  "checkpoint": "latest local Python utility source",
+  "source_workspaces_modified": false,
+  "files": [
+    {
+      "path": "mbps_converter.py",
+      "bytes": 1726,
+      "sha256": "d995adfb84755210f7aadd000c267585033f2a76e18d4c2e7d2098266aaf02c3",
+      "original_sha256": "d995adfb84755210f7aadd000c267585033f2a76e18d4c2e7d2098266aaf02c3",
+      "source": "mbps_converter.py",
+      "content_changed": false
+    }
+  ]
+}
